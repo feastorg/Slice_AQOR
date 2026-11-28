@@ -4,7 +4,7 @@ id: slice-aqor
 name: Aqua ORP Sensor
 summary: Oxidation-reduction potential (ORP) measurement slice with analog amplifier front-end.
 category: sensing
-status: concept
+status: development
 hardware:
   hw_gen_current: 3
   interface: SI1
