@@ -5,7 +5,7 @@
 	(uuid "041a337c-6b0a-4981-b801-553e0fe63e6a")
 	(paper "A4")
 	(title_block
-		(title "BREAD Slice / Aqueous ORP / SLC_AQOR / ORP Amplifier")
+		(title "SLC_AQOR G3 r1")
 		(date "2026-12")
 		(rev "G3 r1")
 	)

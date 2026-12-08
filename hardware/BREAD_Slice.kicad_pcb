@@ -8,7 +8,7 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "BREAD Slice / Aqueous ORP / SLC_AQOR")
+		(title "SLC_AQOR G3 r1")
 		(date "2026-12")
 		(rev "G3 r1")
 	)
