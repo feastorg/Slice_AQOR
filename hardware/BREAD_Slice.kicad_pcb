@@ -3274,6 +3274,18 @@
 				)
 			)
 		)
+		(property "MPN" "C2012X7R1E105K085AB"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d086733d-8b1e-4fe5-ade3-60dc688202c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d77b3886-6be2-441c-858f-c2061edd9591/531c7381-d5b1-45cd-96b9-5c2d54641a1d")
 		(sheetname "/ORP Amplifier/")
@@ -3467,6 +3479,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c93ad800-f253-425d-b9c5-83cda9054b6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "C2012X7R1E105K085AB"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df43a323-b5a8-4dc5-a1c9-39f2c410e857")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3817,6 +3841,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3be42c28-2a79-41d2-bbee-0faafeba653e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "C2012X7R1E105K085AB"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "976d0b0e-df9e-491f-bef8-6e0ac5bd7271")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4313,6 +4349,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ac52d632-fa52-4a4b-bb97-9f9f2b28e843")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ae12542-1890-40fb-82f4-c75f086b94e5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5399,6 +5447,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b2bb4028-f425-4069-bea4-03475bc73360")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ba4a9d5-5591-4223-b869-b34e44a05b15")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6568,6 +6628,18 @@
 				)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB154"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c5448ab-2032-4069-86ee-4111eb219912")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -6712,6 +6784,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0b134f8d-9fa2-40d5-89ea-489590e8fe07")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2d5b19f-8bbe-40f8-9e19-2276e3685e7a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7192,6 +7276,18 @@
 				)
 			)
 		)
+		(property "MPN" "C2012X7R1E105K085AB"
+			(at 0 0 135)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "004ce1e8-37be-46d2-a9c0-f2994ec771ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d77b3886-6be2-441c-858f-c2061edd9591/bfe96277-ff46-4903-9bd3-972d25ecc45f")
 		(sheetname "/ORP Amplifier/")
@@ -7385,6 +7481,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1e627d4b-1cbf-4b09-bcf1-962f2adc159b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "420659c3-db94-405d-9ea9-6e639c3fbcde")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7689,6 +7797,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2f2e3567-8b25-45bb-a109-c8c73b442c75")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "C3216X5R1E226M160AB"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7c06db75-64f0-4335-aba9-0eba3ad1a55e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8524,6 +8646,19 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e8e731e6-e163-47b4-92b0-3d93304d86d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -8671,6 +8806,19 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "388552dd-3baa-4276-ab50-fb7ed1e367ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "RC0805FR-071KL"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "83ec6f3d-8f74-4646-a504-69839772d1bd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8830,6 +8978,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "96b80728-4e0b-419b-aac1-5d55c68e5f98")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "CC1206KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2e8c22e2-8262-4127-83ca-166dad897533")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9045,6 +9207,20 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "dfc3a990-4d33-45d2-b4f8-1c0be80de742")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/32d4b980-678b-4a51-a970-9fff003bbb30")
 		(sheetname "/")
@@ -9252,6 +9428,20 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d62a9ae9-4c13-4e43-ba22-4887336dbdee")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/bd6296d5-5edf-4cf1-99fb-e05739a3220a")
 		(sheetname "/")
@@ -9447,6 +9637,19 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "0cbad70f-5fc1-456e-982b-7b9c73f39d22")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b52f3cf9-f948-4afc-b382-b99f9b3ca921")
 			(effects
 				(font
 					(size 1.27 1.27)

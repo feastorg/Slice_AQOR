@@ -2644,6 +2644,17 @@
 				)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB154"
+			(at 163.83 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f561c9b8-16ea-4a18-baa8-a82bc6447006")
 		)
@@ -3205,6 +3216,17 @@
 				)
 			)
 		)
+		(property "MPN" "C2012X7R1E105K085AB"
+			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d9d6504f-f692-4f85-9be8-08635759a723")
 		)
@@ -3276,6 +3298,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 90.17 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
 			(at 90.17 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3447,6 +3480,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 90.17 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
 			(at 90.17 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -3698,6 +3742,17 @@
 				)
 			)
 		)
+		(property "MPN" "C2012X7R1E105K085AB"
+			(at 129.54 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "02357a20-ece9-4677-a9eb-861a3db6e82d")
 		)
@@ -3769,6 +3824,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 69.85 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 69.85 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3861,6 +3927,17 @@
 				)
 			)
 		)
+		(property "MPN" "C2012X7R1E105K085AB"
+			(at 123.19 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dd6ae67b-e417-4d14-9929-28c8a570e719")
 		)
@@ -3942,6 +4019,17 @@
 				)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 69.85 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1917674a-6c6a-4959-8d01-efbf83852486")
 		)
@@ -4013,6 +4101,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 161.29 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X7R1E105K085AB"
 			(at 161.29 128.27 0)
 			(hide yes)
 			(show_name no)
