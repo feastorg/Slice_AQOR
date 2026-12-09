@@ -19,7 +19,7 @@ That is 0.1365 ADC counts per mV on the Nano's 10-bit 0-5 V ADC. D2
 **Board:** S, 70 × 100 mm · **MCU:** Arduino Nano, socketed ·
 **Generation:** G3 · details in [`slice.yaml`](slice.yaml)
 
-**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/Slice_AQOR/)
+**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/hardware/Slice_AQOR/)
 
 ## Connections
 
