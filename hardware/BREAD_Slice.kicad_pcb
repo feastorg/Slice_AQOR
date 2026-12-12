@@ -11024,6 +11024,17 @@
 		(layer "Edge.Cuts")
 		(uuid "4260f0a8-ef1b-41f3-bf98-9e2ac46a984a")
 	)
+	(gr_text "${SOURCE_STAMP}"
+		(at 157.6 41.8 0)
+		(layer "F.SilkS")
+		(uuid "ebf82d90-eb5f-5e33-b5ff-7057fb14a3c4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
 	(gr_text "GND"
 		(at 128.3263 79.2628 315)
 		(layer "F.SilkS")
