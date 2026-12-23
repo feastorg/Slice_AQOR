@@ -2209,6 +2209,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F4701T5E"
+			(at 193.04 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17673"
+			(at 193.04 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e8dfaf06-87ee-452e-90e3-64799ceabcbe")
 		)
@@ -2280,6 +2302,28 @@
 			)
 		)
 		(property "Description" "Small-signal Schottky diode, SOT-23 (1 = A, 2 = NC, 3 = K)"
+			(at 200.66 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BAT54,215"
+			(at 200.66 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C85084"
 			(at 200.66 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -2448,7 +2492,18 @@
 				)
 			)
 		)
-		(property "MPN" "CC0805KRX7R9BB154"
+		(property "MPN" "TCC0805X7R154K500DT"
+			(at 163.83 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C376934"
 			(at 163.83 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -2753,6 +2808,28 @@
 				(justify left top)
 			)
 		)
+		(property "MPN" "031-5431-1010"
+			(at 80.01 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 80.01 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "MH2"
 			(uuid "e668aae1-e59e-4bf3-a51b-1500f7f57ee5")
 		)
@@ -2831,6 +2908,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 143.51 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F4992T5E"
+			(at 143.51 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17719"
 			(at 143.51 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3020,7 +3119,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X7R1E105K085AB"
+		(property "MPN" "CL21B105KBFNNNE"
+			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
 			(at 119.38 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3112,7 +3222,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X5R1C106K085AC"
+		(property "MPN" "CL21A106KAYNNNE"
+			(at 90.17 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 90.17 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3194,6 +3315,28 @@
 			)
 		)
 		(property "Description" "Unregulated 60-mA Charge Pump Voltage Inverter with Variable Switching Frequency 50 kHz - 250 kHz, SOT-23-5"
+			(at 142.24 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS60400DBVR"
+			(at 142.24 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C9839"
 			(at 142.24 127 0)
 			(hide yes)
 			(show_name no)
@@ -3294,7 +3437,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X5R1C106K085AC"
+		(property "MPN" "CL21A106KAYNNNE"
+			(at 90.17 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 90.17 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -3374,6 +3528,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 135.89 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F3002T5E"
+			(at 135.89 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17621"
 			(at 135.89 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3465,7 +3641,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X7R1E105K085AB"
+		(property "MPN" "CL21B105KBFNNNE"
+			(at 129.54 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
 			(at 129.54 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3558,6 +3745,17 @@
 			)
 		)
 		(property "MPN" "CC0805KRX7R9BB104"
+			(at 69.85 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
 			(at 69.85 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3753,6 +3951,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 69.85 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1917674a-6c6a-4959-8d01-efbf83852486")
 		)
@@ -3834,7 +4043,18 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X7R1E105K085AB"
+		(property "MPN" "CL21B105KBFNNNE"
+			(at 161.29 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28323"
 			(at 161.29 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -3925,6 +4145,28 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F2002T5E"
+			(at 163.83 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4328"
+			(at 163.83 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "232ecc6f-deb2-42dc-a48d-35c32e743080")
 		)
@@ -3995,6 +4237,28 @@
 			)
 		)
 		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
+			(at 162.56 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TL072HIDR"
+			(at 162.56 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4370389"
 			(at 162.56 62.23 0)
 			(hide yes)
 			(show_name no)

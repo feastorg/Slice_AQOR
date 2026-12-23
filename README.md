@@ -27,8 +27,7 @@ That is 0.1365 ADC counts per mV on the Nano's 10-bit 0-5 V ADC. D2
 | --- | --- | --- |
 | J2 | none (BNC jack) | ORP probe: centre pin to U2A's input, shell to GND |
 
-SW2, a one-position slide switch, shorts the BNC centre
-to GND when closed. Leave it open to measure.
+For a zero check, put a BNC shorting cap on J2.
 
 ## Nano pin map
 
@@ -43,11 +42,12 @@ to GND when closed. Leave it open to measure.
 
 ## Status
 
-- Built: not yet built. The silkscreen title reads "R1 11-2026".
+- Built: not yet built. The silkscreen title reads "BREAD Slice / Aqueous ORP / SLC_AQOR / G3 r1 12-2026".
+- Assembly: snap the JLC panel's rails off and sand the edge before soldering the
+  hand parts; a break-off tab sits partly in front of D1.
 - Tested: no bench records. The front end has a SPICE check (see Use).
 - Known issues: [#9](https://github.com/feastorg/Slice_AQOR/issues/9)
-  (buck values, input parts, part numbers, amplifier routing and the silk
-  title, left after core v1) and [#2](https://github.com/feastorg/Slice_AQOR/issues/2)
+  (core v1 follow-ups) and [#2](https://github.com/feastorg/Slice_AQOR/issues/2)
   (re-place the amplifier block, for r2).
 
 ## Use
