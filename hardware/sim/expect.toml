@@ -5,29 +5,32 @@
 # U2B_OUT = -(R3/R1) U2A_OUT - (R3/R2) (-5 V) = 5 * 20k/49.9k - (20k/30k) Vorp
 #         = 2.0040 - 0.6667 Vorp,
 # low-passed at f = 1 / (2 pi R3 C14) = 1 / (2 pi 20k 150n) = 53.05 Hz (tau = 3.0 ms).
-# ORP_IN (A0) = U2B_OUT less R4 (4.7k) times D2's reverse leakage (below 2 mV).
+# ORP_IN (A0) = U2B_OUT less R4 (1k) times D2's reverse leakage (below 0.4 mV).
+# R7 (100k, between J2 and U2A) limits a 12 V fault on the BNC to about (12 - 5.6) / 100k = 64 uA in
+# U2's input diode (10 mA allowed, TL07xH data sheet 5.1). In use it carries U2A's bias only.
 # So +2000 mV reads 0.671 V, 0 mV reads 2.004 V, -2000 mV reads 3.337 V on the Nano's A0
 # (0.1365 ADC counts per mV on a 10-bit 0-5 V ADC). The 2.004 V offset scales with |-5V|.
 #
 # The probe is V3 behind R100 = 100 Mohm. The model's input bias current (JFET gate
 # leakage, ~35 pA) drops ~3.5 mV across it, so every ORP_IN reading carries
-# +0.6667 * 3.5 = +2.3 mV, and D2's leakage takes off ~1.5-1.9 mV; the rtols allow both.
+# +0.6667 * 3.5 = +2.3 mV, and D2's leakage takes off ~0.3-0.4 mV; the rtols allow both.
 # A measure without `expect` is printed, not checked.
 #
 # D2 is the Nexperia BAT54 model (models/bat54.lib: a diode with IS = 2.117e-7, N = 1,
 # RS = 2.7, in parallel with 18 Mohm). Reverse leakage at VR: VR / 18M + IS.
 #
 # Fault case (V4, R104, D102: copies of R4 and D2): U2B's output held at -4.8 V, as when
-# U2B saturates negative. Clamp current I = (4.8 - Vd) / 4.7k with
-# Vd = Vt ln(I / IS) + I RS, Vt = 25.86 mV at 27 C: I = 0.9743 mA, Vd = 0.2208 V, so A0
-# sits at -0.221 V, above the ATmega328P's -0.5 V limit. The data sheet's maximum VF at
-# 1 mA is 320 mV (BAT54, 1 July 2022, p. 3): A0 >= -0.32 V worst case.
+# U2B saturates negative. Clamp current I = (4.8 - Vd) / 1k with
+# Vd = Vt ln(I / IS) + I RS, Vt = 25.86 mV at 27 C: I = 4.530 mA, Vd = 0.2701 V, so A0
+# sits at -0.270 V, above the ATmega328P's -0.5 V limit. The data sheet's maximum VF at
+# 10 mA is 400 mV (BAT54, 1 July 2022, p. 3): A0 >= -0.40 V worst case. 1k instead of 4.7k keeps
+# D2's leakage at 85 C (20 uA) to 20 mV at A0 instead of 94 mV.
 #
 # Rail headroom: the SLOJ067 model clamps the output at VC/VE = 2.2 V plus a diode drop
 # inside each rail, about +/-3.45 V on +/-5 V. U2B's highest output, 3.337 V at -2000 mV,
 # sits just under it. The model does not limit U2A's input common-mode range.
 
-mirrors = ["R1", "R2", "R3", "R4", "C14", "D2", "R104=R4", "D102=D2", "U201=U2", "U202=U2"]
+mirrors = ["R1", "R2", "R3", "R4", "R7", "C14", "D2", "R104=R4", "D102=D2", "U201=U2", "U202=U2"]
 
 # DC: V3 (probe EMF) swept -2.5 .. +2.5 V, R100 = 100 Mohm. V4 is a fixed -4.8 V.
 
@@ -95,9 +98,9 @@ meas = "find v(/u2b_out) at=1"
 expect = 1.3373
 rtol = 0.01
 
-# Informational: D2's leakage offset at A0 is U2B_OUT - ORP_IN = 4.7k * (VR / 18M + IS):
-# by hand 1.35 mV at +1000 mV (VR = 1.337 V; compare u2b_at_p1000 with orp_at_p1000),
-# 1.52 mV at 0 mV (VR = 2.004 V), 1.87 mV at -2000 mV (VR = 3.337 V, 0.38 ADC counts).
+# Informational: D2's leakage offset at A0 is U2B_OUT - ORP_IN = 1k * (VR / 18M + IS):
+# by hand 0.29 mV at +1000 mV (VR = 1.337 V; compare u2b_at_p1000 with orp_at_p1000),
+# 0.32 mV at 0 mV (VR = 2.004 V), 0.40 mV at -2000 mV (VR = 3.337 V, 0.08 ADC counts).
 # U2B_OUT at 0 mV, to subtract orp_at_0 from
 [[measure]]
 name = "u2b_at_0"
@@ -130,20 +133,20 @@ name = "u2a_bias_offset"
 analysis = "dc"
 meas = "find v(/u2a_out) at=0"
 
-# Fault: A0 with U2B's output at -4.8 V: -Vd = -0.2208 V (above -0.5 V)
+# Fault: A0 with U2B's output at -4.8 V: -Vd = -0.2701 V (above -0.5 V)
 [[measure]]
 name = "fault_a0"
 analysis = "dc"
 meas = "find v(/a0_fault) at=0"
-expect = -0.2208
+expect = -0.2701
 rtol = 0.02
 
-# Fault: clamp current through R104 and D102 into V4's + terminal: 0.9743 mA
+# Fault: clamp current through R104 and D102 into V4's + terminal: 4.530 mA
 [[measure]]
 name = "fault_clamp_current"
 analysis = "dc"
 meas = "find i(v4) at=0"
-expect = 0.9743e-3
+expect = 4.530e-3
 rtol = 0.01
 
 # TRAN: V3 steps 0 -> 1 V at 1 ms.
