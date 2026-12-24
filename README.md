@@ -27,6 +27,9 @@ That is 0.1365 ADC counts per mV on the Nano's 10-bit 0-5 V ADC. D2
 | --- | --- | --- |
 | J2 | ORP PROBE (BNC jack) | ORP probe: centre pin to U2A's input through R7 (100k), shell to GND |
 
+**Only an ORP probe goes in this jack.** The other water slices use the same BNC, and a
+pH electrode or an oxygen probe here reads as a normal ORP.
+
 For a zero check, put a BNC shorting cap on J2. R7 limits a wrong voltage on J2:
 12 V drives about 65 µA into U2.
 
@@ -73,6 +76,10 @@ resistance adds about +18 mV. So:
 2. ORP = (A0zero - A0) / 0.6667.
 3. Check one point in an ORP standard and correct for it.
 
+**Average A0 over whole mains periods:** 100 ms suits both 50 and 60 Hz. The board's
+filter passes about 70 % of mains, so 100 mV peak of it in the water moves a single
+sample by about ±70 mV, with no sign of it.
+
 **A broken wire cannot be detected.** An open input floats, so A0 can sit anywhere,
 plausible values included. A shorted probe reads 0 mV.
 
@@ -80,8 +87,9 @@ This board does not measure temperature, and an ORP standard's value depends on 
 take it from another sensor.
 
 **Supply.** The Nano's ADC measures against its 5 V rail. On USB alone that rail is
-near 4.7 V and every count reads about 6 % high. Calibrate and measure on the
-same supply.
+near 4.7 V. The reading at 0 mV does not move, because its offset follows the rail, but
+the distance from 0 mV reads about 6 % too large. Do not scale the counts: calibrate
+and measure on the same supply.
 
 **USB.** A USB cable in the Nano puts about 4 V on the +12V of a Loaf that has
 no power. Power the Loaf, or take the slice out first.
