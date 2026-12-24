@@ -63,7 +63,8 @@ while you read ORP in the same water.
 off by up to about ±60 mV and the slope by ±2 %, and the charge pump's own
 resistance adds about +18 mV. So:
 
-1. Put a shorting cap on J2 and note A0 as A0zero.
+1. Put a shorting cap on J2 and note A0 as A0zero. If A0 does not go to about 2.0 V,
+   check the -5 V rail (U3).
 2. ORP = (A0zero - A0) / 0.6667.
 3. Check one point in an ORP standard and correct for it.
 
