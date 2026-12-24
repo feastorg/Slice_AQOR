@@ -25,9 +25,16 @@ That is 0.1365 ADC counts per mV on the Nano's 10-bit 0-5 V ADC. D2
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
-| J2 | none (BNC jack) | ORP probe: centre pin to U2A's input, shell to GND |
+| J2 | ORP PROBE (BNC jack) | ORP probe: centre pin to U2A's input through R7 (100k), shell to GND |
 
-For a zero check, put a BNC shorting cap on J2.
+For a zero check, put a BNC shorting cap on J2. R7 limits a wrong voltage on J2:
+12 V drives about 65 µA into U2.
+
+**Probes in one tank.** The probe input is not isolated, and the BNC shell is the
+board's ground. Do not share a tank with an earthed pump or heater unless the
+Loaf's supply floats and no USB cable is connected: a current through the water
+upsets the reading and can damage the reference electrode. Power AQEC off
+while you read ORP in the same water.
 
 ## Nano pin map
 
@@ -51,6 +58,27 @@ For a zero check, put a BNC shorting cap on J2.
   (re-place the amplifier block, for r2).
 
 ## Use
+
+**Calibration.** One ADC count is 7.3 mV of ORP. With 1 % resistors the zero can be
+off by up to about ±60 mV and the slope by ±2 %, and the charge pump's own
+resistance adds about +18 mV. So:
+
+1. Put a shorting cap on J2 and note A0 as A0zero.
+2. ORP = (A0zero - A0) / 0.6667.
+3. Check one point in an ORP standard and correct for it.
+
+**A broken wire cannot be detected.** An open input floats, so A0 can sit anywhere,
+plausible values included. A shorted probe reads 0 mV.
+
+This board does not measure temperature, and an ORP standard's value depends on it:
+take it from another sensor.
+
+**Supply.** The Nano's ADC measures against its 5 V rail. On USB alone that rail is
+near 4.7 V and every count reads about 6 % high. Calibrate and measure on the
+same supply.
+
+**USB.** A USB cable in the Nano puts about 4 V on the +12V of a Loaf that has
+no power. Power the Loaf, or take the slice out first.
 
 The SPICE check in `hardware/sim/` tests the span, offset, filter and
 clamp figures above against the schematic: run
