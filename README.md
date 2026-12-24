@@ -33,8 +33,13 @@ For a zero check, put a BNC shorting cap on J2. R7 limits a wrong voltage on J2:
 **Probes in one tank.** The probe input is not isolated, and the BNC shell is the
 board's ground. Do not share a tank with an earthed pump or heater unless the
 Loaf's supply floats and no USB cable is connected: a current through the water
-upsets the reading and can damage the reference electrode. Power AQEC off
-while you read ORP in the same water.
+upsets the reading and can damage the reference electrode. If AQEC
+must share the water, power it off while you read ORP.
+
+Put at most one sensor without isolation in a tank. AQPH, AQOR, AQEC, AQDO and any
+grounded-junction thermocouple share the Loaf's ground. For the others use
+Slice_ACAR_S2L, Slice_ACAR_L2L or Slice_AOEM, which isolate each probe, and
+thermocouples with insulated junctions.
 
 ## Nano pin map
 
@@ -63,7 +68,8 @@ while you read ORP in the same water.
 off by up to about ±60 mV and the slope by ±2 %, and the charge pump's own
 resistance adds about +18 mV. So:
 
-1. Put a shorting cap on J2 and note A0 as A0zero.
+1. Put a shorting cap on J2 and note A0 as A0zero. If A0 does not go to about 2.0 V,
+   check the -5 V rail (U3).
 2. ORP = (A0zero - A0) / 0.6667.
 3. Check one point in an ORP standard and correct for it.
 
