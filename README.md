@@ -48,7 +48,7 @@ thermocouples with insulated junctions.
 
 | Pin | Net | Purpose |
 | --- | --- | --- |
-| D2 | ESTOP | E-stop input, LOW = stop: bus pin 6 through R5 (1k), R6 (100k) to GND |
+| D2 | ESTOP | E-stop input, LOW = stop: bus pin 6, R5 (1k), R6 (100k) to GND, through the buffer U4 |
 | D3 | INT | slot bus INT |
 | D4 | SYNC | slot bus SYNC |
 | D5 | LED | status LED D1 (WS2812B-4020) |
@@ -58,6 +58,8 @@ thermocouples with insulated junctions.
 ## Status
 
 - Built: not yet built. The silkscreen title reads "BREAD Slice / Aqueous ORP / SLC_AQOR / G3 r1 12-2026".
+- Soldered by hand: the Nano (A1), the WS2812B-4020 (D1), the bus socket (J1) and the
+  BNC jack (J2).
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
   hand parts; a break-off tab sits partly in front of D1.
 - Tested: no bench records. The front end has a SPICE check (see Use).
@@ -103,9 +105,10 @@ clamp figures above against the schematic: run
 
 Firmware: none yet.
 
-**D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on: one
-Slice that drives it high keeps every Slice running. Do not run example sketches that use
-pins 2 to 5: D3, D4 and D5 are INT, SYNC and the status LED.
+**D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on:
+U4 keeps such a sketch from holding the other Slices at run, but this Slice would no
+longer see a stop. Do not run example sketches that use pins 2 to 5: D3, D4 and D5 are
+INT, SYNC and the status LED.
 ([Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input))
 
 ---
