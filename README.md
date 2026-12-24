@@ -48,7 +48,7 @@ thermocouples with insulated junctions.
 
 | Pin | Net | Purpose |
 | --- | --- | --- |
-| D2 | ESTOP | E-stop input, LOW = stop: bus pin 6 through R5 (1k), R6 (100k) to GND |
+| D2 | ESTOP | E-stop input, LOW = stop: bus pin 6, R5 (1k), R6 (100k) to GND, through the buffer U4 |
 | D3 | INT | slot bus INT |
 | D4 | SYNC | slot bus SYNC |
 | D5 | LED | status LED D1 (WS2812B-4020) |
@@ -58,6 +58,8 @@ thermocouples with insulated junctions.
 ## Status
 
 - Built: not yet built. The silkscreen title reads "BREAD Slice / Aqueous ORP / SLC_AQOR / G3 r1 12-2026".
+- Soldered by hand: the Nano (A1), the WS2812B-4020 (D1), the bus socket (J1) and the
+  BNC jack (J2).
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
   hand parts; a break-off tab sits partly in front of D1.
 - Tested: no bench records. The front end has a SPICE check (see Use).
@@ -91,17 +93,23 @@ near 4.7 V. The reading at 0 mV does not move, because its offset follows the ra
 the distance from 0 mV reads about 6 % too large. Do not scale the counts: calibrate
 and measure on the same supply.
 
-**USB.** A USB cable in the Nano puts about 4 V on the +12V of a Loaf that has
-no power. Power the Loaf, or take the slice out first.
+**USB.** The 5 V buck starts at about 7.6 V on the bus (8.1 V at most) and stops at
+about 6.7 V (7.4 V at most), so it stays off while only USB feeds the Slice. USB still puts
+about 4 V on the bus of an unpowered Loaf: do not plug USB into a Slice there. Unplug it
+before you switch the Loaf off: other Slices may lack this protection.
 
 The SPICE check in `hardware/sim/` tests the span, offset, filter and
 clamp figures above against the schematic: run
 `python3 hardware/sim/check.py` from the repo root with `kicad-cli` and
 `ngspice` on PATH.
 
-Firmware: none yet. Firmware for this board must read the e-stop (D2)
-with no internal pull-up, as [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-polarity)
-requires of a G3 board.
+Firmware: none yet.
+
+**D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on:
+U4 keeps such a sketch from holding the other Slices at run, but this Slice would no
+longer see a stop. Do not run example sketches that use pins 2 to 5: D3, D4 and D5 are
+INT, SYNC and the status LED.
+([Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input))
 
 ---
 
