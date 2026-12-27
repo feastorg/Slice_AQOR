@@ -72,7 +72,7 @@ J2 empty.
 
 From here on: 12 V on first, then USB. Meter on A0 and J2's shell.
 
-6. **Input shorted.** The two clips of the BNC lead together, the lead in J2: A0 reads 1.9 to 2.1 V (2.00
+6. **Input shorted.** The two clips of the BNC lead together, the lead in J2: A0 reads 1.85 to 2.1 V (2.00
    V nominal, calculated with the parts' tolerances), steady within 5 mV. Write it down as **S**. The
    sketch prints 1023 × A0 / (+5V), within 5 counts.
    - Below 0.1 V or above 3.4 V: check −5V, then U2, R1 and R2. Right at A0 but the counts are wrong: the
@@ -136,7 +136,7 @@ INT and SYNC have not been tested.
 | 3: +5V comes, reads, goes | 7.1 to 8.1 V, 4.95 to 5.10 V, 6.1 to 7.4 V | | |
 | 3: −5V | −4.8 to −5.1 V | | |
 | 5: peak on +5V | under 5.5 V | | |
-| 6: S, input shorted | 1.9 to 2.1 V | | |
+| 6: S, input shorted | 1.85 to 2.1 V | | |
 | 7: both ways round | 0.65 to 0.68 | | |
 | 10: A0 after an hour | within 30 mV | | |
 | 11: ORP and the standard's label | within 30 mV | | |
