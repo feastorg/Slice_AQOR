@@ -9,13 +9,17 @@ The board is not built, so nothing has been measured. Values marked "calculated"
 fails, switch off, do what it says, and repeat it before you go on. The simulation of the front end:
 [README](../README.md#use).
 
-- **You need** a Nano with a test sketch; a bench supply for 12 V with a current limit and an output
+- **You need** a Nano with the test sketch; a bench supply for 12 V with a current limit and an output
   switch; a meter; an oscilloscope; three plug wires for the bus socket J1; 1 kΩ on two clip leads, the
   **stop lead**; a BNC lead with two clips; a 1.5 V AA cell; and for the last section an ORP probe with a
   BNC plug, an ORP standard in a beaker, and a thermometer.
-- **The test sketch** does not exist yet. It needs about ten lines: `Serial` at 115200, the Nano's D2, D3
-  and D4 as inputs with no pull-up, `StatusLed` of bread-slice-core on green, and once a second
-  `analogRead(A0)` and `digitalRead(2)` on one line. Load it with the Nano on the desk.
+- **The test sketch** is in `firmware/`. Load it with the Nano on the desk, from the repo's root:
+  `pio run -d firmware -t upload`, then `pio device monitor -d firmware`, 115200 baud. It takes no
+  commands. Once a second it prints a line such as `A0:410 D2:0`: one raw reading of A0 in ADC counts, not
+  averaged, and the Nano's D2, where 0 is stop. On the desk both inputs are open, so any values are right
+  there. On the board D1 is blue for a second after a reset, then red while the Nano's D2 is 0 and green
+  while it is 1. **Without the stop lead `D2:0` and red are right.** Opening the monitor usually resets
+  the Nano. It has not run on a board.
 - **What can hurt.** This board has no dangerous voltage and no hot part. The board itself can be
   destroyed: nothing protects U1 against reversed polarity, and 12 V on a signal pin destroys the Nano.
   Plug wires into J1 only with everything off.
@@ -61,7 +65,7 @@ J2 empty.
 
 4. Switch off and put the Nano in, its USB socket over the word "USB". No Loaf, limit 0.3 A. USB in, 12 V
    off: +5V reads 4.3 to 4.9 V (calculated), and +12V about 4 V, or less with the supply connected. D1 is
-   green.
+   blue for a second, then red: the stop line is open.
    - +5V outside 4 to 5.3 V: USB out, back to step 2. D1 dark: check D1, and that the sketch runs.
 5. Oscilloscope on +5V, single shot, trigger at 5.3 V. Switch the 12 V on with USB in: the peak stays
    under 5.5 V, and +5V then reads 4.95 to 5.10 V. This once: normally the 12 V comes first. Switch the 12
@@ -75,7 +79,7 @@ From here on: 12 V on first, then USB. Meter on A0 and J2's shell.
 
 6. **Input shorted.** The two clips of the BNC lead together, the lead in J2: A0 reads 1.85 to 2.1 V (2.00
    V nominal, calculated with the parts' tolerances), steady within 5 mV. Write it down as **S**. The
-   sketch prints 1023 × A0 / (+5V), within 5 counts.
+   sketch prints 1023 × A0 / (+5V) after `A0:`, within 5 counts, with A0 and +5V as the meter reads them.
    - Below 0.1 V or above 3.4 V: check −5V, then U2, R1 and R2. Right at A0 but the counts are wrong: the
      Nano's seat, or its A0.
 7. **The AA cell.** Measure its voltage **V**, about 1.5 V. The centre's clip on its plus, the shell's on
@@ -92,16 +96,16 @@ see a broken wire.
 
 This Slice drives nothing, so a stop has nothing to switch off here. It must read the line.
 
-8. Nothing in J1 pin 6 ("ESTOP"): the sketch prints 0 for the Nano's pin D2, which is stop. Switch off,
-   put the third plug wire in pin 6, clip the stop lead's 1 kΩ from it to the Nano's 5V pin, and check
-   that it touches nothing else. Never leave the 1 kΩ out. Switch on: the wire reads about 4.9 V, and the
-   sketch prints 1.
-   - Always 0: check R5, R10 and U4. Always 1: check R6 and U4. In both cases switch off and take the stop
-     lead and its wire off before you go on.
+8. Nothing in J1 pin 6 ("ESTOP"): the sketch prints `D2:0`, which is stop, and D1 is red. Switch off, put
+   the third plug wire in pin 6, clip the stop lead's 1 kΩ from it to the Nano's 5V pin, and check that it
+   touches nothing else. Never leave the 1 kΩ out. Switch on: the wire reads about 4.9 V, the sketch
+   prints `D2:1`, and D1 is green.
+   - Always `D2:0`: check R5, R10 and U4. Always `D2:1`: check R6 and U4. In both cases switch off and
+     take the stop lead and its wire off before you go on.
 9. **On a Loaf** with its e-stop wired and no other Slice in it. Switch off and take the supply's wires
    out of J1. The BNC lead in J2, clips together. Seat the Slice with the Loaf off. Loaf on, then USB: A0
-   is S, within 50 mV. Stop released: the sketch prints 1. Pressed: 0. Released: 1. Then USB out
-   **first**, and the Loaf off.
+   is S, within 50 mV. Stop released: `D2:1`, green. Pressed: `D2:0`, red. Released: `D2:1`, green. Then
+   USB out **first**, and the Loaf off.
     - Wrong only here: check the Slice's seat and the Loaf's e-stop.
 
 ## An hour in the case
@@ -127,8 +131,8 @@ beaker stands on wood or plastic, with no earthed heater, stirrer or thermocoupl
     off, take the probe out, rinse it, and store it as its maker says.
 
 **A board that passes this page is still not ready for** a tank: read "Probes in one tank" in the README
-first. It has no firmware, so no calibration and no averaging over the mains, and the bus lines SDA, SCL,
-INT and SYNC have not been tested.
+first. The test sketch has no calibration and no averaging over the mains, and the bus lines SDA, SCL, INT
+and SYNC have not been tested.
 
 ## Results
 
