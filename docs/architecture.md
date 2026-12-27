@@ -11,4 +11,4 @@ Aqueous Oxidation-Reduction Potential (ORP) sensor amplifier/conditioning slice.
 
 ## Firmware
 
-_Not yet developed._
+Only a bench test sketch in `firmware/`, for the steps of the [testing page](testing.md).
